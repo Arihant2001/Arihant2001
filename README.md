@@ -2,13 +2,12 @@
 
 **Software Engineer | Problem Solver | Tech Enthusiast**
 
-I enjoy building things, solving challenging problems, and constantly pushing my limits as a developer.
+I turn messy workflows into fast, intuitive products - caring equally about clean UX and solid engineering.
 
-- 💻 Software Development & Competitive Programming
-- 🧠 Data Structures & Algorithms
-- 🚀 Building projects that turn ideas into reality
-- 📈 Always learning and improving
-- 🌍 India
+- 🏗️ **Build:** End-to-end tools that eliminate daily friction
+- 🧩 **Solve:** First-principles thinking for clean, edge-case-safe systems
+- 🛡️ **Craft:** Consistent UI, strict data isolation, maintainable code
+- 🚀 **Grow:** Shipping real projects and sharpening algorithmic thinking
 
 ---
 
